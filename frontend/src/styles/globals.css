@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Lacquerware + gilt palette — pulled from Khmer temple woodwork and
+     silk weaving rather than a default SaaS blue/purple gradient. */
+  --color-ink: #211410;
+  --color-panel: #32211b;
+  --color-panel-border: #4a332b;
+  --color-gold: #c9a227;
+  --color-gold-soft: #e4c567;
+  --color-jade: #2f6e5e;
+  --color-brick: #a8412b;
+  --color-ivory: #f4ead8;
+  --color-ivory-dim: #cfc0a8;
+}
+
+* {
+  border-color: var(--color-panel-border);
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-ivory);
+}
+
+::selection {
+  background-color: var(--color-gold);
+  color: var(--color-ink);
+}
+
+/* Thin gold-leaf hairline used to divide sections instead of a plain
+   border — echoes gilded trim on lacquerware boxes. */
+.gilt-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-gold) 20%,
+    var(--color-gold) 80%,
+    transparent
+  );
+  opacity: 0.6;
+}
+
+/* Krama-inspired checked texture, used sparingly as a card corner accent,
+   never as a full background (that would tip into costume/kitsch). */
+.krama-corner {
+  background-image: repeating-linear-gradient(
+      45deg,
+      var(--color-gold) 0,
+      var(--color-gold) 2px,
+      transparent 2px,
+      transparent 8px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      var(--color-gold) 0,
+      var(--color-gold) 2px,
+      transparent 2px,
+      transparent 8px
+    );
+  opacity: 0.35;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

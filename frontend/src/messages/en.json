@@ -1,0 +1,48 @@
+{
+  "nav": {
+    "products": "Products",
+    "compare": "Compare",
+    "login": "Log in",
+    "signup": "Sign up"
+  },
+  "hero": {
+    "eyebrow": "AI-powered comparison",
+    "title": "Know which one is right, before you buy.",
+    "subtitle": "Paste two products — from Trov or anywhere else — and get a clear, honest verdict on which one to buy and why.",
+    "cta": "Start a comparison",
+    "vsLabel": "vs",
+    "sealCaption": "AI verdict"
+  },
+  "compare": {
+    "title": "Compare two products",
+    "subtitle": "Pick from Trov's catalog or paste a link from another site.",
+    "productA": "Product A",
+    "productB": "Product B",
+    "catalogTab": "From Trov",
+    "linkTab": "Paste a link",
+    "linkPlaceholder": "https://example.com/product/...",
+    "searchPlaceholder": "Search products…",
+    "submit": "Get the AI verdict",
+    "loading": "Reading both products and weighing the tradeoffs…",
+    "winner": "Recommended",
+    "scoreLabel": "Match score",
+    "verdictTitle": "The verdict",
+    "breakdown": {
+      "title": "How this score was calculated",
+      "priceValue": "Price value",
+      "featureCoverage": "Feature coverage",
+      "reviewSentiment": "Review sentiment"
+    }
+  },
+  "products": {
+    "title": "Browse products",
+    "empty": "No products match that search yet.",
+    "priceFrom": "From",
+    "viewDetails": "View details",
+    "compareThis": "Compare this"
+  },
+  "footer": {
+    "tagline": "A practicum project comparing products the honest way.",
+    "rights": "All rights reserved."
+  }
+}
